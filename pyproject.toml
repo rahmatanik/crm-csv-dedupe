@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crm-csv-dedupe"
+version = "1.0.0"
+description = "Find and merge duplicate contacts in CRM CSV exports using normalized email/phone matching and fuzzy names."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahmat Ullah" }]
+keywords = ["crm", "csv", "deduplication", "contacts", "data-cleaning"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/rahmatanik/crm-csv-dedupe"
+
+[project.scripts]
+crm-dedupe = "crm_dedupe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
